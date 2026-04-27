@@ -1,1 +1,314 @@
-{"0": {"status": "shortlisted", "note": ""}, "4": {"status": "shortlisted", "note": ""}, "7": {"status": "shortlisted", "note": ""}, "9": {"status": "shortlisted", "note": ""}, "16": {"status": "shortlisted", "note": ""}, "18": {"status": "shortlisted", "note": ""}, "20": {"status": "shortlisted", "note": ""}, "34": {"status": "shortlisted", "note": ""}, "36": {"status": "shortlisted", "note": ""}, "39": {"status": "shortlisted", "note": ""}, "42": {"status": "shortlisted", "note": ""}, "44": {"status": "shortlisted", "note": ""}, "46": {"status": "shortlisted", "note": ""}, "47": {"status": "shortlisted", "note": ""}, "49": {"status": "shortlisted", "note": ""}, "53": {"status": "shortlisted", "note": ""}, "55": {"status": "shortlisted", "note": ""}, "68": {"status": "shortlisted", "note": ""}, "81": {"status": "shortlisted", "note": ""}, "114": {"status": "shortlisted", "note": ""}, "146": {"status": "shortlisted", "note": ""}, "151": {"status": "shortlisted", "note": ""}, "162": {"status": "shortlisted", "note": ""}, "195": {"status": "shortlisted", "note": ""}, "197": {"status": "shortlisted", "note": ""}, "210": {"status": "shortlisted", "note": ""}, "230": {"status": "shortlisted", "note": ""}}
+{
+  "0": {
+    "status": "shortlisted",
+    "note": ""
+  },
+  "1": {
+    "status": "rejected",
+    "note": ""
+  },
+  "2": {
+    "status": "rejected",
+    "note": ""
+  },
+  "3": {
+    "status": "rejected",
+    "note": ""
+  },
+  "4": {
+    "status": "shortlisted",
+    "note": ""
+  },
+  "5": {
+    "status": "rejected",
+    "note": ""
+  },
+  "6": {
+    "status": "rejected",
+    "note": ""
+  },
+  "7": {
+    "status": "shortlisted",
+    "note": ""
+  },
+  "8": {
+    "status": "rejected",
+    "note": ""
+  },
+  "9": {
+    "status": "shortlisted",
+    "note": ""
+  },
+  "10": {
+    "status": "rejected",
+    "note": ""
+  },
+  "11": {
+    "status": "rejected",
+    "note": ""
+  },
+  "12": {
+    "status": "rejected",
+    "note": ""
+  },
+  "14": {
+    "status": "rejected",
+    "note": ""
+  },
+  "15": {
+    "status": "rejected",
+    "note": ""
+  },
+  "16": {
+    "status": "shortlisted",
+    "note": ""
+  },
+  "17": {
+    "status": "rejected",
+    "note": ""
+  },
+  "18": {
+    "status": "shortlisted",
+    "note": ""
+  },
+  "19": {
+    "status": "rejected",
+    "note": ""
+  },
+  "20": {
+    "status": "shortlisted",
+    "note": ""
+  },
+  "21": {
+    "status": "rejected",
+    "note": ""
+  },
+  "22": {
+    "status": "rejected",
+    "note": ""
+  },
+  "23": {
+    "status": "rejected",
+    "note": ""
+  },
+  "24": {
+    "status": "rejected",
+    "note": ""
+  },
+  "25": {
+    "status": "rejected",
+    "note": ""
+  },
+  "26": {
+    "status": "rejected",
+    "note": ""
+  },
+  "27": {
+    "status": "rejected",
+    "note": ""
+  },
+  "28": {
+    "status": "rejected",
+    "note": ""
+  },
+  "29": {
+    "status": "rejected",
+    "note": ""
+  },
+  "30": {
+    "status": "rejected",
+    "note": ""
+  },
+  "31": {
+    "status": "rejected",
+    "note": ""
+  },
+  "32": {
+    "status": "rejected",
+    "note": ""
+  },
+  "33": {
+    "status": "rejected",
+    "note": ""
+  },
+  "34": {
+    "status": "shortlisted",
+    "note": ""
+  },
+  "35": {
+    "status": "rejected",
+    "note": ""
+  },
+  "36": {
+    "status": "shortlisted",
+    "note": ""
+  },
+  "37": {
+    "status": "rejected",
+    "note": ""
+  },
+  "38": {
+    "status": "rejected",
+    "note": ""
+  },
+  "39": {
+    "status": "shortlisted",
+    "note": ""
+  },
+  "40": {
+    "status": "rejected",
+    "note": ""
+  },
+  "41": {
+    "status": "rejected",
+    "note": ""
+  },
+  "42": {
+    "status": "shortlisted",
+    "note": ""
+  },
+  "43": {
+    "status": "rejected",
+    "note": ""
+  },
+  "44": {
+    "status": "shortlisted",
+    "note": ""
+  },
+  "45": {
+    "status": "rejected",
+    "note": ""
+  },
+  "46": {
+    "status": "shortlisted",
+    "note": ""
+  },
+  "47": {
+    "status": "shortlisted",
+    "note": ""
+  },
+  "48": {
+    "status": "rejected",
+    "note": ""
+  },
+  "49": {
+    "status": "shortlisted",
+    "note": ""
+  },
+  "50": {
+    "status": "rejected",
+    "note": ""
+  },
+  "51": {
+    "status": "rejected",
+    "note": ""
+  },
+  "52": {
+    "status": "rejected",
+    "note": ""
+  },
+  "53": {
+    "status": "shortlisted",
+    "note": ""
+  },
+  "54": {
+    "status": "rejected",
+    "note": ""
+  },
+  "55": {
+    "status": "shortlisted",
+    "note": ""
+  },
+  "56": {
+    "status": "rejected",
+    "note": ""
+  },
+  "57": {
+    "status": "rejected",
+    "note": ""
+  },
+  "58": {
+    "status": "rejected",
+    "note": ""
+  },
+  "59": {
+    "status": "rejected",
+    "note": ""
+  },
+  "60": {
+    "status": "rejected",
+    "note": ""
+  },
+  "61": {
+    "status": "rejected",
+    "note": ""
+  },
+  "62": {
+    "status": "rejected",
+    "note": ""
+  },
+  "63": {
+    "status": "rejected",
+    "note": ""
+  },
+  "64": {
+    "status": "rejected",
+    "note": ""
+  },
+  "65": {
+    "status": "rejected",
+    "note": ""
+  },
+  "66": {
+    "status": "rejected",
+    "note": ""
+  },
+  "67": {
+    "status": "rejected",
+    "note": ""
+  },
+  "68": {
+    "status": "shortlisted",
+    "note": ""
+  },
+  "69": {
+    "status": "rejected",
+    "note": ""
+  },
+  "81": {
+    "status": "shortlisted",
+    "note": ""
+  },
+  "114": {
+    "status": "shortlisted",
+    "note": ""
+  },
+  "146": {
+    "status": "shortlisted",
+    "note": ""
+  },
+  "151": {
+    "status": "shortlisted",
+    "note": ""
+  },
+  "162": {
+    "status": "shortlisted",
+    "note": ""
+  },
+  "195": {
+    "status": "shortlisted",
+    "note": ""
+  },
+  "197": {
+    "status": "shortlisted",
+    "note": ""
+  },
+  "210": {
+    "status": "shortlisted",
+    "note": ""
+  },
+  "230": {
+    "status": "shortlisted",
+    "note": ""
+  }
+}
